@@ -1,0 +1,187 @@
+/* BABYMETALCLUB / gyaru magazine art direction.
+   Deliberately last in the cascade. No external fonts or images. */
+:root {
+  --petal:#ffd3e6; --sugar:#fff5f8; --pink:#ff81b9; --hot:#ee388f;
+  --cherry:#b4004d; --wine:#7c1645; --black-cherry:#25121d;
+  --rule:#d79ab6; --soft-rule:#ecd0df; --cream:#fff4d9;
+  --display:'Bookman Old Style','URW Bookman',Georgia,'Times New Roman',serif;
+  --label:'Arial Black','Trebuchet MS',Arial,sans-serif;
+  --sans:'Trebuchet MS','Arial',sans-serif;
+  --serif:var(--display);
+  --paper:var(--sugar); --ink:var(--black-cherry); --muted:#795165; --line:var(--rule);
+  --purple:var(--hot); --rose-paper:var(--sugar); --rose-ink:var(--black-cherry);
+  --rose-dark:var(--black-cherry); --rose-red:var(--cherry); --rose-line:var(--rule);
+  --edition-paper:var(--sugar); --edition-ink:var(--black-cherry); --edition-line:var(--rule);
+  --print-paper:var(--sugar); --print-ink:var(--black-cherry); --print-rule:var(--rule); --print-accent:var(--cherry);
+  --campaign-black:var(--black-cherry); --campaign-pink:var(--petal); --campaign-milk:var(--sugar); --campaign-plum:var(--wine);
+}
+body { background:var(--sugar)!important; color:var(--black-cherry); --paper:var(--sugar); --ink:var(--black-cherry); --line:var(--rule); --muted:#795165; font-family:var(--sans); }
+::selection {background:var(--cherry); color:white}
+:where(button,a,input,select):focus-visible {outline:2px solid var(--cherry);outline-offset:4px}
+/* The original crest remains unaltered. The type lockup is separate. */
+body .edition-header {background:var(--black-cherry)!important;color:var(--petal)!important;border-bottom:3px solid var(--hot);}
+body .edition-header .brand,body .edition-header .nav a,body .edition-header .tools a,body .edition-header .tools button {color:inherit!important}
+.brand-lockup span {font-family:var(--display);font-weight:800;font-style:italic;letter-spacing:-.085em;}
+.edition-header .nav a,.edition-header .tools a,.edition-header .tools button {font-family:var(--sans);font-weight:800!important;letter-spacing:.045em;text-transform:uppercase;}
+body .edition-header .nav a.active,body .edition-header .nav a:hover,body .edition-header .tools a:hover,body .edition-header .tools button:hover {color:#ff8fc4!important;}
+.edition-header .nav a.active {border-color:var(--pink)}
+.edition-header .edition-bag {background:var(--petal);color:var(--black-cherry)!important;padding:7px 10px;border:1px solid var(--pink)!important;}
+body .edition-header .tools .edition-bag {color:var(--black-cherry)!important}
+.edition-header .tools .edition-bag:hover {background:#fff2f8;color:var(--cherry)!important}
+.edition-header .store-wishlist {color:var(--pink)!important}
+/* Main cover: magazine masthead is outside the photography, never over faces. */
+.campaign-cover {border-bottom:2px solid var(--black-cherry);background:var(--black-cherry)}
+.campaign-masthead {height:clamp(96px,11.2vw,164px);padding:9px clamp(18px,4vw,65px) 12px;display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--petal);color:var(--cherry);border-bottom:2px solid var(--black-cherry);position:relative;overflow:hidden;}
+.campaign-masthead h1 {font-family:var(--display);font-style:italic;font-weight:800;font-size:clamp(46px,8.5vw,126px);line-height:.92;letter-spacing:-.087em;white-space:nowrap;margin:0;padding-right:.12em;text-shadow:2px 2px 0 #fff6fa;}
+.campaign-issue {border-left:1px solid var(--cherry);align-self:center;padding-left:clamp(14px,2vw,28px);min-width:max-content;display:flex;flex-direction:column;gap:7px;align-items:flex-start;line-height:1.1;}
+.campaign-issue b {font:italic 800 clamp(17px,2.1vw,29px)/1.1 var(--display);letter-spacing:-.045em;}
+.campaign-issue a {display:flex;align-items:center;gap:9px;text-transform:uppercase;font:800 10px/1.3 var(--sans);letter-spacing:.12em;}
+.campaign-issue a svg {width:15px;height:15px;}
+.campaign-issue a:hover {text-decoration:underline;text-underline-offset:3px;}
+.campaign-triptych {height:calc(100svh - 72px - clamp(96px,11.2vw,164px));min-height:470px;background:var(--black-cherry);gap:3px;}
+.campaign-triptych .campaign-rail a {background:var(--petal);color:var(--black-cherry);border:1px solid var(--black-cherry);box-shadow:3px 3px 0 var(--black-cherry);font-family:var(--sans);font-weight:800;text-transform:uppercase;letter-spacing:.055em;}
+.campaign-triptych .campaign-rail a:hover {background:var(--cherry);color:white;}
+.campaign-links {background:var(--cherry);border-color:var(--black-cherry);color:white;}
+.campaign-links>span {color:#ffdeec;}
+.campaign-links a {font-weight:800;letter-spacing:.045em;}
+.campaign-links a:hover {color:var(--cream);}
+/* Display type: a thick, curved, late-2000s fashion-editorial serif.
+   Neutral labels and numerals use a legible, heavy sans-serif. */
+.editorial-heading h1,.editorial-heading h2,.print-heading h1,.print-heading h2,
+.photo-lookbook>h1,.photo-shop-entry h2,.photo-related h2,.photo-lookbook-trend h2,
+.collection-lead h2,.store-film-lead h1,.photo-film .store-film-lead h1,
+.photo-detail-info h1,.collection-masthead h1,.nav-page .nav-list a,
+.overlay-menu .nav-list a,.success h1,.auth-content h1,.empty h2,
+.summary h2,.checkout-layout .form-stack h2,.edition-product .edition-category h2 {
+  font-family:var(--display)!important;font-style:italic!important;font-weight:800!important;
+  letter-spacing:-.065em;line-height:1.02;
+}
+.editorial-heading h2 {font-size:clamp(54px,7vw,116px);margin:0;}
+.editorial-heading h1,.editorial-heading h2,.print-heading h1,.print-heading h2,
+.photo-shop-entry h2,.photo-lookbook-trend h2,.photo-related h2,.collection-lead h2 {color:var(--cherry);}
+.home-shop-editorial {background:var(--sugar);}
+.editorial-heading,.print-heading {border-color:var(--cherry);border-bottom-width:2px;}
+.editorial-heading .store-all,.print-text-link,.photo-shop-entry .store-all,.edition-text-link {font-family:var(--sans);font-weight:800;letter-spacing:.035em;color:var(--cherry);}
+.home-feature-grid .product-info h3,.catalog-grid .product-info h3,.edition-grid .product-info h3 {font-family:var(--sans);font-size:14px;font-weight:700;letter-spacing:-.02em;line-height:1.4;color:var(--black-cherry);}
+.home-feature-grid .product-info span,.catalog-grid .product-info span,.edition-grid .product-info span {font-family:var(--label);font-size:13px;font-weight:800;color:var(--cherry);letter-spacing:-.02em;}
+.product-card .product-image {background:#f8dbe9;border:1px solid var(--rule);}
+.product-card .fav {color:var(--black-cherry)!important;background:var(--sugar)!important;border:1px solid var(--rule)!important;border-radius:50%;}
+.product-card .fav:hover,.product-card .fav.on {color:var(--cherry)!important;border-color:var(--cherry)!important;}
+.fav.on svg {fill:var(--hot)!important;stroke:var(--cherry)!important;}
+.home-sequence,.home-sequence-stage,.home-sequence-plate {background:var(--wine);color:var(--sugar);}
+.home-sequence-caption h2 {font-family:var(--display);font-weight:800;letter-spacing:-.075em;line-height:1.02;color:var(--petal);}
+.home-sequence-caption a {font-weight:700;color:var(--sugar);}
+.home-sequence-progress {background:#b76b8c;}
+.home-sequence-progress i {background:var(--pink);}
+.photo-home>.photo-opening {background:var(--petal);padding-inline:clamp(16px,4.6vw,74px);}
+.editorial-stories figcaption a,.lookbook-plates span {font-family:var(--display);font-style:italic;font-weight:800;letter-spacing:-.035em;font-size:clamp(18px,2vw,30px);border-color:var(--cherry);color:var(--wine);}
+.story-plate {border:1px solid var(--cherry);background:var(--petal);}
+.photo-shop-entry {color:var(--black-cherry);border-color:var(--cherry);}
+.photo-shop-entry nav a {font-weight:700;}
+/* Each landing has its own pink/black tone; titles share the magazine type. */
+body[data-route=shop] .cover-shop {background:var(--cherry);color:var(--sugar);}
+.cover-categories {background:var(--black-cherry);color:var(--pink);}
+.cover-wishlist {background:var(--petal);color:var(--cherry);}
+.cover-navigation {background:var(--wine);color:var(--petal);}
+.landing-cover .cover-title .page-title {font-family:var(--display)!important;font-style:italic!important;font-weight:800!important;letter-spacing:-.07em;line-height:.96;}
+.cover-editorial .cover-title .page-title {text-shadow:2px 2px 0 #25121d30;}
+.cover-caption {font-family:var(--label);font-weight:800;letter-spacing:.08em;text-transform:uppercase;}
+.category-grid .collection h3 {font-family:var(--display)!important;font-weight:800!important;font-style:italic!important;line-height:1;}
+.store-category-link .caption {background:var(--petal);color:var(--cherry);border-bottom:1px solid var(--rule);}
+.collection-masthead {background:var(--wine);color:var(--petal);}
+.collection-masthead h1 {overflow-wrap:normal;word-break:normal;}
+.collection-masthead a {font-weight:800;color:var(--sugar);}
+.filters,.v4-product-pagination {border-color:var(--rule);}
+.filter-list .pill,.filters label.micro,.edition-view button {font-family:var(--sans);font-weight:700;color:var(--black-cherry);}
+.filter-list .pill.active {color:var(--cherry);border-color:var(--cherry);border-bottom-width:2px;}
+.edition-view button[aria-pressed=true] {color:var(--cherry);font-weight:800;}
+/* Commerce: darker cherry accents meet WCAG text contrast; no effects over inputs. */
+.btn,.edition-product .btn[data-act=add],.edition-buy .detail-actions .btn,.auth-content .btn,.cart-layout .btn,.checkout-layout .btn,.success .btn,.search-panel .btn {
+  background:var(--cherry);color:white;border:1px solid var(--cherry);font-family:var(--sans);font-weight:800;letter-spacing:.045em;text-transform:uppercase;
+}
+.btn:hover,.edition-product .btn[data-act=add]:hover,.edition-buy .detail-actions .btn:hover,.auth-content .btn:hover,.cart-layout .btn:hover,.checkout-layout .btn:hover,.success .btn:hover,.search-panel .btn:hover {background:var(--black-cherry);border-color:var(--black-cherry);color:white;}
+.btn.outline {background:transparent;color:var(--cherry);border-color:var(--cherry);}
+.btn.outline:hover {background:var(--cherry);color:white;}
+.edition-product .detail-info h1 {font-family:var(--display)!important;font-weight:800!important;font-style:italic!important;letter-spacing:-.055em;line-height:1.05!important;color:var(--cherry);overflow-wrap:break-word;}
+.edition-product .detail-photo,.edition-gallery .gallery-thumb,.photo-gallery-image {background:var(--petal);}
+.edition-gallery .gallery-thumb.active,.photo-gallery-strip button[aria-pressed=true] {border:2px solid var(--cherry);}
+.edition-gallery-step,.edition-zoom {background:var(--sugar);color:var(--cherry);}
+.detail-info .detail-price,.edition-buy .detail-price {font-family:var(--label);font-weight:900;font-size:clamp(22px,2.2vw,32px);color:var(--cherry);letter-spacing:-.045em;}
+.edition-buy .option .micro,.edition-buy .stock-note {font-family:var(--sans);font-weight:700;color:#795165;}
+.edition-buy .sizes button {background:var(--sugar);border-color:var(--rule);font-weight:700;}
+.edition-buy .sizes button.active {background:var(--cherry);border-color:var(--cherry);color:white;}
+.edition-buy .swatch.active {outline-color:var(--cherry);}
+.edition-title-row .fav {color:var(--cherry);}
+.edition-quantity,.edition-buy .details-text details {border-color:var(--rule);}
+.edition-buy .official-link,.v4-product-pagination a:hover {color:var(--cherry);}
+.v4-product-pagination a:hover {background:var(--petal);}
+body[data-route=signin] {background:#fff1f5!important;}
+body[data-route=signup] {background:#ffd3e6!important;}
+.auth-content h1 {color:var(--cherry);}
+.auth-image-caption {background:var(--black-cherry);color:var(--petal);font-weight:800;letter-spacing:.06em;}
+.field label,.form-stack label:not(.payment-option) {font-weight:700;}
+.field input,.checkout-layout .field input,.auth-content .field input {border-color:var(--rule);background:#fffbfd;}
+.field input:focus {border-color:var(--cherry);}
+input[type=radio],input[type=checkbox] {accent-color:var(--cherry);}
+.auth-content .auth-switch {border-color:var(--rule);}
+.auth-switch a {color:var(--cherry);font-weight:800;}
+.cover-utility {background:var(--petal);color:var(--cherry);}
+.cover-checkout {background:var(--black-cherry);color:var(--petal);}
+.summary {border:1px solid var(--rule)!important;background:#ffe5f0!important;}
+.summary h2,.checkout-layout .form-stack h2,.success h1,.empty h2 {color:var(--cherry);}
+.summary-total {border-color:var(--cherry);font-family:var(--label);font-weight:800;color:var(--cherry);}
+.cart-item,.checkout-layout .payment-option {border-color:var(--rule);}
+.success-mark {background:var(--cherry)!important;color:white!important;border-radius:50%!important;}
+.success-visual a {background:var(--cherry);color:white;font-weight:800;}
+.photo-detail-info h1 {color:var(--cherry);}
+.photo-detail-caption {color:#795165;}
+.photo-gallery-controls button,.print-bottom a:hover {color:var(--cherry);}
+.photo-film .store-film-lead h1 {color:var(--cherry);}
+.overlay-menu {background:var(--petal)!important;color:var(--black-cherry)!important;}
+.overlay-menu .close-menu,.overlay-menu .nav-list a,.nav-page .nav-list a {color:var(--cherry)!important;border-color:var(--rule);}
+.overlay-menu .nav-list a:hover,.nav-page .nav-list a:hover {color:var(--black-cherry)!important;}
+.overlay-menu .nav-extra {color:#704257;}
+.search-panel .search-box {background:var(--sugar);border:2px solid var(--cherry);}
+.search-box h2 {font-family:var(--display);font-weight:800;font-style:italic;color:var(--cherry);}
+#toast {background:var(--black-cherry);color:var(--petal);}
+.edition-lightbox {background:var(--black-cherry);color:var(--petal);}
+/* Dark final spread, echoing the original crest's black and gold. */
+body .store-footer,body[data-route=home] .store-footer,body[data-route=trend] .store-footer,body[data-route=lookbook] .store-footer {background:var(--black-cherry)!important;color:var(--petal)!important;border-top:3px solid var(--hot)!important;}
+body .store-footer .brand,body .store-footer .brand-lockup span {color:var(--petal)!important;}
+.store-footer a:hover {color:#fff!important;}
+.store-footer-note {color:#f0bdd5!important;border-color:#79465e!important;}
+.end-frame {border-color:#79465e;}
+.end-shop {font-family:var(--sans);font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--petal);}
+@media(max-width:1024px) {
+  .campaign-triptych {height:calc(100svh - 64px - clamp(96px,11.2vw,164px));}
+  .campaign-masthead h1 {font-size:clamp(46px,8.5vw,105px);}
+}
+@media(max-width:760px) {
+  body .edition-header {border-bottom-width:2px;}
+  .brand-lockup span {font-size:18px;}
+  .edition-header .tools a,.edition-header .tools button {font-size:10px!important;letter-spacing:0;}
+  .edition-header .edition-bag {padding:5px 6px;}
+  .campaign-masthead {height:auto;min-height:84px;padding:10px 14px 9px;gap:8px;flex-wrap:wrap;}
+  .campaign-masthead h1 {font-size:clamp(35px,9.8vw,67px);line-height:1.03;letter-spacing:-.075em;text-shadow:1px 1px 0 #fff6fa;}
+  .campaign-issue {width:100%;flex-direction:row;align-items:center;justify-content:space-between;padding:0;border:0;gap:10px;}
+  .campaign-issue b {font-size:16px;}
+  .campaign-issue a {font-size:10px;}
+  .campaign-triptych {height:calc(100svh - 146px);min-height:470px;max-height:800px;gap:2px;}
+  .campaign-triptych .campaign-rail a {font-size:11px;letter-spacing:.025em;box-shadow:2px 2px 0 var(--black-cherry);}
+  .editorial-heading h2 {font-size:49px;}
+  .home-feature-grid .product-info h3,.catalog-grid .product-info h3,.edition-grid .product-info h3 {font-size:12px;}
+  .home-feature-grid .product-info span,.catalog-grid .product-info span,.edition-grid .product-info span {font-size:12px;}
+  .editorial-stories figcaption a,.lookbook-plates span {font-size:18px;}
+  .edition-product .detail-info h1 {font-size:clamp(30px,8.6vw,39px)!important;}
+  .collection-masthead h1 {font-size:clamp(36px,10vw,49px);overflow-wrap:anywhere;}
+  .auth-content h1 {font-size:clamp(38px,11vw,51px)!important;}
+  .success h1 {font-size:clamp(45px,13vw,68px)!important;}
+}
+@media(max-width:360px) {
+  .brand-lockup img {height:30px;}
+  .brand-lockup span {font-size:16px;}
+  .edition-header .tools {gap:6px!important;}
+  .campaign-masthead h1 {font-size:34px;}
+}
+/* Final hierarchy correction after product-page visual QA. */
+.edition-product .detail-info .detail-price {font:900 clamp(23px,2.15vw,31px)/1.2 var(--label)!important;letter-spacing:-.035em;}

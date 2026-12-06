@@ -1,0 +1,9 @@
+{
+  "name": "babymetalclub-independent-demo",
+  "version": "8.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "dev": "node scripts/serve.mjs"
+  }
+}
