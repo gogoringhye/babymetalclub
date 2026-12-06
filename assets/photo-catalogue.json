@@ -1,0 +1,793 @@
+[
+  {
+    "id": "cream-coat",
+    "name": "Fur-trim coat / Beige",
+    "price": 189000,
+    "photo": "photo-000",
+    "photos": [
+      "photo-000",
+      "photo-093"
+    ],
+    "cat": "Outerwear",
+    "type": "Outerwear",
+    "label": "Demo collection",
+    "desc": "Statement outerwear with a distinctive silhouette.",
+    "colors": [
+      {
+        "name": "Beige",
+        "hex": "#ba9c7d"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "black-coat",
+    "name": "Double-breasted coat / Black",
+    "price": 179000,
+    "photo": "photo-107",
+    "photos": [
+      "photo-107",
+      "photo-095",
+      "photo-050"
+    ],
+    "cat": "Outerwear",
+    "type": "Outerwear",
+    "label": "Demo collection",
+    "desc": "Statement outerwear with a distinctive silhouette.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#27232b"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "ivory-coat",
+    "name": "Fur-trim coat / Ivory",
+    "price": 189000,
+    "photo": "photo-085",
+    "photos": [
+      "photo-085",
+      "photo-097"
+    ],
+    "cat": "Outerwear",
+    "type": "Outerwear",
+    "label": "Demo collection",
+    "desc": "Statement outerwear with a distinctive silhouette.",
+    "colors": [
+      {
+        "name": "Ivory",
+        "hex": "#f2eae1"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "ruffle-white",
+    "name": "Ruffle halter top / White",
+    "price": 59000,
+    "photo": "photo-051",
+    "photos": [
+      "photo-051",
+      "photo-052"
+    ],
+    "cat": "Tops",
+    "type": "Tops",
+    "label": "Demo collection",
+    "desc": "A styling piece for layering or wearing on its own.",
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#f6f3ef"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "ruffle-beige",
+    "name": "Ruffle halter top / Beige",
+    "price": 59000,
+    "photo": "photo-053",
+    "photos": [
+      "photo-053",
+      "photo-055"
+    ],
+    "cat": "Tops",
+    "type": "Tops",
+    "label": "Demo collection",
+    "desc": "A styling piece for layering or wearing on its own.",
+    "colors": [
+      {
+        "name": "Beige",
+        "hex": "#c9b0a7"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "ruffle-black",
+    "name": "Ruffle halter top / Black",
+    "price": 59000,
+    "photo": "photo-054",
+    "photos": [
+      "photo-054",
+      "photo-057"
+    ],
+    "cat": "Tops",
+    "type": "Tops",
+    "label": "Demo collection",
+    "desc": "A styling piece for layering or wearing on its own.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#1e1c23"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "cutout-pink",
+    "name": "Cutout top / Pink & black",
+    "price": 64000,
+    "photo": "photo-061",
+    "photos": [
+      "photo-061",
+      "photo-062"
+    ],
+    "cat": "Tops",
+    "type": "Tops",
+    "label": "Demo collection",
+    "desc": "A styling piece for layering or wearing on its own.",
+    "colors": [
+      {
+        "name": "Pink / Black",
+        "hex": "#c9acb8"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "stripe-black",
+    "name": "Striped hooded top / Black",
+    "price": 69000,
+    "photo": "photo-067",
+    "photos": [
+      "photo-067",
+      "photo-072",
+      "photo-111"
+    ],
+    "cat": "Tops",
+    "type": "Tops",
+    "label": "Demo collection",
+    "desc": "A styling piece for layering or wearing on its own.",
+    "colors": [
+      {
+        "name": "Black / White",
+        "hex": "#29282b"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "stripe-red",
+    "name": "Striped hooded top / Red",
+    "price": 69000,
+    "photo": "photo-073",
+    "photos": [
+      "photo-073",
+      "photo-074"
+    ],
+    "cat": "Tops",
+    "type": "Tops",
+    "label": "Demo collection",
+    "desc": "A styling piece for layering or wearing on its own.",
+    "colors": [
+      {
+        "name": "Red / White",
+        "hex": "#ad2439"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "stripe-white",
+    "name": "Sheer striped knit / White",
+    "price": 62000,
+    "photo": "photo-080",
+    "photos": [
+      "photo-080",
+      "photo-066",
+      "photo-112"
+    ],
+    "cat": "Tops",
+    "type": "Tops",
+    "label": "Demo collection",
+    "desc": "A styling piece for layering or wearing on its own.",
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#eee6dd"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "grey-knit",
+    "name": "Textured knit set / Grey",
+    "price": 129000,
+    "photo": "photo-071",
+    "photos": [
+      "photo-071",
+      "photo-077"
+    ],
+    "cat": "Set up",
+    "type": "Set up",
+    "label": "Demo collection",
+    "desc": "A coordinated look for easy styling.",
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#96959d"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "pink-knit",
+    "name": "Textured knit set / Pink",
+    "price": 129000,
+    "photo": "photo-078",
+    "photos": [
+      "photo-078",
+      "photo-079"
+    ],
+    "cat": "Set up",
+    "type": "Set up",
+    "label": "Demo collection",
+    "desc": "A coordinated look for easy styling.",
+    "colors": [
+      {
+        "name": "Pink",
+        "hex": "#eb92b5"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "leopard-zip",
+    "name": "Leopard zip hoodie",
+    "price": 98000,
+    "photo": "photo-094",
+    "photos": [
+      "photo-094",
+      "photo-101"
+    ],
+    "cat": "Outerwear",
+    "type": "Outerwear",
+    "label": "Demo collection",
+    "desc": "Statement outerwear with a distinctive silhouette.",
+    "colors": [
+      {
+        "name": "Leopard",
+        "hex": "#9f8d83"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "stud-black",
+    "name": "Studded off-shoulder top / Black",
+    "price": 62000,
+    "photo": "photo-023",
+    "photos": [
+      "photo-023",
+      "photo-022"
+    ],
+    "cat": "Tops",
+    "type": "Tops",
+    "label": "Demo collection",
+    "desc": "A styling piece for layering or wearing on its own.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#29242d"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "stud-pink",
+    "name": "Studded off-shoulder top / Pink",
+    "price": 62000,
+    "photo": "photo-024",
+    "photos": [
+      "photo-024",
+      "photo-016"
+    ],
+    "cat": "Tops",
+    "type": "Tops",
+    "label": "Demo collection",
+    "desc": "A styling piece for layering or wearing on its own.",
+    "colors": [
+      {
+        "name": "Pink",
+        "hex": "#dca4b7"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "logo-white",
+    "name": "Leopard-letter logo top / White",
+    "price": 49000,
+    "photo": "photo-011",
+    "photos": [
+      "photo-011",
+      "photo-003"
+    ],
+    "cat": "Tops",
+    "type": "Tops",
+    "label": "Demo collection",
+    "desc": "A styling piece for layering or wearing on its own.",
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#f4f1ef"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "logo-black",
+    "name": "Leopard-letter logo top / Black",
+    "price": 49000,
+    "photo": "photo-012",
+    "photos": [
+      "photo-012",
+      "photo-002"
+    ],
+    "cat": "Tops",
+    "type": "Tops",
+    "label": "Demo collection",
+    "desc": "A styling piece for layering or wearing on its own.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#282329"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "bow-top",
+    "name": "Bow print top / Pink",
+    "price": 56000,
+    "photo": "photo-014",
+    "photos": [
+      "photo-014",
+      "photo-015"
+    ],
+    "cat": "Tops",
+    "type": "Tops",
+    "label": "Demo collection",
+    "desc": "A styling piece for layering or wearing on its own.",
+    "colors": [
+      {
+        "name": "Pink",
+        "hex": "#f0a1c4"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "lace-top",
+    "name": "Lace-up top / Pink",
+    "price": 64000,
+    "photo": "photo-017",
+    "photos": [
+      "photo-017",
+      "photo-025",
+      "photo-026"
+    ],
+    "cat": "Tops",
+    "type": "Tops",
+    "label": "Demo collection",
+    "desc": "A styling piece for layering or wearing on its own.",
+    "colors": [
+      {
+        "name": "Pink",
+        "hex": "#dd91bc"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "collar-top",
+    "name": "Collared long-sleeve top / Pink",
+    "price": 59000,
+    "photo": "photo-027",
+    "photos": [
+      "photo-027",
+      "photo-028"
+    ],
+    "cat": "Tops",
+    "type": "Tops",
+    "label": "Demo collection",
+    "desc": "A styling piece for layering or wearing on its own.",
+    "colors": [
+      {
+        "name": "Pink",
+        "hex": "#e63e88"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "bear-black",
+    "name": "Ear hood zip jacket / Black",
+    "price": 109000,
+    "photo": "photo-039",
+    "photos": [
+      "photo-039",
+      "photo-040"
+    ],
+    "cat": "Outerwear",
+    "type": "Outerwear",
+    "label": "Demo collection",
+    "desc": "Statement outerwear with a distinctive silhouette.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#2f243b"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "bear-ivory",
+    "name": "Ear hood zip jacket / Ivory",
+    "price": 109000,
+    "photo": "photo-041",
+    "photos": [
+      "photo-041"
+    ],
+    "cat": "Outerwear",
+    "type": "Outerwear",
+    "label": "Demo collection",
+    "desc": "Statement outerwear with a distinctive silhouette.",
+    "colors": [
+      {
+        "name": "Ivory",
+        "hex": "#f0e6da"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "rose-hood",
+    "name": "Rose print zip hoodie",
+    "price": 99000,
+    "photo": "photo-035",
+    "photos": [
+      "photo-035",
+      "photo-034"
+    ],
+    "cat": "Outerwear",
+    "type": "Outerwear",
+    "label": "Demo collection",
+    "desc": "Statement outerwear with a distinctive silhouette.",
+    "colors": [
+      {
+        "name": "Rose print",
+        "hex": "#262633"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "pink-ruffle",
+    "name": "Ruffle mini skirt / Pink",
+    "price": 69000,
+    "photo": "photo-008",
+    "photos": [
+      "photo-008"
+    ],
+    "cat": "Bottoms",
+    "type": "Bottoms",
+    "label": "Demo collection",
+    "desc": "A statement bottom designed to pair with the collection.",
+    "colors": [
+      {
+        "name": "Pink",
+        "hex": "#d7abc0"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "flare-pants",
+    "name": "Flared trousers / Black",
+    "price": 79000,
+    "photo": "photo-007",
+    "photos": [
+      "photo-007"
+    ],
+    "cat": "Bottoms",
+    "type": "Bottoms",
+    "label": "Demo collection",
+    "desc": "A statement bottom designed to pair with the collection.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#232329"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "leopard-tote",
+    "name": "Leopard-print tote",
+    "price": 49000,
+    "photo": "photo-070",
+    "photos": [
+      "photo-070",
+      "photo-110"
+    ],
+    "cat": "Bags",
+    "type": "Bags",
+    "label": "Demo collection",
+    "desc": "An everyday statement accessory.",
+    "colors": [
+      {
+        "name": "Leopard",
+        "hex": "#a99b8e"
+      }
+    ],
+    "sizes": [
+      "ONE SIZE"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "check-skirt",
+    "name": "Check mini skirt / Red",
+    "price": 65000,
+    "photo": "photo-068",
+    "photos": [
+      "photo-068",
+      "photo-069"
+    ],
+    "cat": "Bottoms",
+    "type": "Bottoms",
+    "label": "Demo collection",
+    "desc": "A statement bottom designed to pair with the collection.",
+    "colors": [
+      {
+        "name": "Red / Black",
+        "hex": "#9e3447"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "boys-zip",
+    "name": "Hooded vest / Black",
+    "price": 89000,
+    "photo": "photo-001",
+    "photos": [
+      "photo-001",
+      "photo-091"
+    ],
+    "cat": "Boys",
+    "type": "Boys",
+    "label": "Demo collection",
+    "desc": "A relaxed styling piece from the Boys edit.",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#212329"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "boys-lace",
+    "name": "Lace-up long-sleeve top / Grey",
+    "price": 69000,
+    "photo": "photo-081",
+    "photos": [
+      "photo-081",
+      "photo-089"
+    ],
+    "cat": "Boys",
+    "type": "Boys",
+    "label": "Demo collection",
+    "desc": "A relaxed styling piece from the Boys edit.",
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#80818b"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "boys-cream",
+    "name": "Button-detail top / Cream",
+    "price": 59000,
+    "photo": "photo-086",
+    "photos": [
+      "photo-086",
+      "photo-098"
+    ],
+    "cat": "Boys",
+    "type": "Boys",
+    "label": "Demo collection",
+    "desc": "A relaxed styling piece from the Boys edit.",
+    "colors": [
+      {
+        "name": "Cream",
+        "hex": "#d9c2a0"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  },
+  {
+    "id": "boys-print",
+    "name": "Flag print top",
+    "price": 49000,
+    "photo": "photo-104",
+    "photos": [
+      "photo-104",
+      "photo-090"
+    ],
+    "cat": "Boys",
+    "type": "Boys",
+    "label": "Demo collection",
+    "desc": "A relaxed styling piece from the Boys edit.",
+    "colors": [
+      {
+        "name": "Cream / Grey",
+        "hex": "#c4bfb5"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": "In stock"
+  }
+]
